@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Observatorio de Economía Familiar</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <div class="logo">
+            💰 Observatorio Económico
+        </div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#contexto">Contexto</a>
+            <a href="#estadisticas">Datos</a>
+            <a href="#simuladores">Simuladores</a>
+            <a href="#casos">Casos</a>
+            <a href="#conclusiones">Conclusiones</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+
+    <section id="inicio" class="hero">
+
+        <div class="hero-contenido">
+
+            <h1>
+                Simulador de Economía Familiar e Inflación
+            </h1>
+
+            <p>
+                Una aplicación web interactiva diseñada para comprender
+                cómo el aumento de precios afecta el presupuesto familiar,
+                el poder adquisitivo y la planificación económica.
+            </p>
+            <img
+            src="img/portada.jpg"
+            alt="Economía Familiar"
+            class="hero-img">
+
+            <a href="#simuladores" class="btn">
+                Iniciar Simulación
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- CONTEXTO -->
+
+    <section id="contexto" class="contenedor">
+
+        <h2>Contexto del Problema</h2> 
+        <div class="contexto-grid">
+
+        <img
+        src="img/economia.jpg"
+        alt="Economía"
+        class="imagen-contexto">
+
+    
+
+        <div class="card">
+
+            <p>
+                Muchas familias enfrentan aumentos constantes en el precio
+                de productos básicos, transporte y servicios.
+            </p>
+
+            <p>
+                Aunque los ingresos permanezcan iguales,
+                la capacidad de compra disminuye.
+            </p>
+
+            <p>
+                Este observatorio permite simular situaciones reales
+                y analizar sus consecuencias económicas.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ESTADÍSTICAS -->
+
+    <section id="estadisticas">
+
+        <h2>Características del Proyecto</h2>
+
+        <div class="stats-grid">
+
+            <div class="stat">
+                <h3>4</h3>
+                <p>Simuladores</p>
+            </div>
+
+            <div class="stat">
+                <h3>100%</h3>
+                <p>Responsivo</p>
+            </div>
+
+            <div class="stat">
+                <h3>HTML</h3>
+                <p>Estructura</p>
+            </div>
+
+            <div class="stat">
+                <h3>CSS</h3>
+                <p>Diseño</p>
+            </div>
+
+            <div class="stat">
+                <h3>JS</h3>
+                <p>Interactividad</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SIMULADORES -->
+
+    <section id="simuladores">
+
+        <h2>Simuladores Económicos</h2>
+
+        <div class="grid">
+
+            <!-- PODER ADQUISITIVO -->
+
+            <div class="card">
+
+                <h3>Pérdida del Poder Adquisitivo</h3>
+                <img
+                src="img/inflacion.jpg"
+                alt="Inflación"
+                class="img-card">
+
+                <input type="number" id="ingreso"
+                    placeholder="Ingreso mensual">
+
+                <input type="number" id="gastoAntes"
+                    placeholder="Gasto anterior">
+
+                <input type="number" id="gastoAhora"
+                    placeholder="Gasto actual">
+
+                <button onclick="calcularPoder()">
+                    Calcular
+                </button>
+
+                <div id="resultadoPoder"></div>
+
+            </div>
+
+            <!-- COMPRA -->
+
+            <div class="card">
+
+                <h3>Compras Familiares</h3>
+                <img
+                src="img/compras.jpg"
+                alt="Compras"
+                class="img-card">
+
+                <input type="number" id="presupuesto"
+                    placeholder="Presupuesto">
+
+                <input type="number" id="precio"
+                    placeholder="Precio">
+
+                <input type="number" id="cantidad"
+                    placeholder="Cantidad">
+
+                <button onclick="calcularCompra()">
+                    Calcular
+                </button>
+
+                <div id="resultadoCompra"></div>
+
+            </div>
+
+            <!-- INFLACIÓN -->
+
+            <div class="card">
+
+                <h3>Aumento de Precios</h3>
+                <img
+                src="img/precios.jpg"
+                alt="Precios"
+                class="img-card">
+                <input type="number" id="precioAnterior"
+                    placeholder="Precio anterior">
+
+                <input type="number" id="precioActual"
+                    placeholder="Precio actual">
+
+                <button onclick="calcularInflacion()">
+                    Calcular
+                </button>
+
+                <div id="resultadoInflacion"></div>
+
+            </div>
+
+            <!-- TRANSPORTE -->
+
+            <div class="card">
+
+                <h3>Costo de Transporte</h3>
+                <img
+src="img/transporte.jpg"
+alt="Transporte"
+class="img-card">
+
+                <input type="number" id="distanciaNormal"
+                    placeholder="Distancia normal">
+
+                <input type="number" id="distanciaDesvio"
+                    placeholder="Distancia con desvío">
+
+                <input type="number" id="costoKm"
+                    placeholder="Costo por km">
+
+                <button onclick="calcularTransporte()">
+                    Calcular
+                </button>
+
+                <div id="resultadoTransporte"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CASOS -->
+
+    <section id="casos">
+
+        <h2>Casos de Estudio</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>Caso 1</h3>
+                <p>Ingreso: 5000 Bs</p>
+                <p>Gasto Antes: 2500 Bs</p>
+                <p>Gasto Actual: 3500 Bs</p>
+            </div>
+
+            <div class="card">
+                <h3>Caso 2</h3>
+                <p>Presupuesto: 500 Bs</p>
+                <p>Total Compra: 580 Bs</p>
+            </div>
+
+            <div class="card">
+                <h3>Caso 3</h3>
+                <p>Precio anterior: 8 Bs</p>
+                <p>Precio actual: 11 Bs</p>
+            </div>
+
+            <div class="card">
+                <h3>Caso 4</h3>
+                <p>Distancia normal: 10 km</p>
+                <p>Distancia con desvío: 16 km</p>
+            </div>
+
+        </div>
+
+    </section>
+    <section id="galeria">
+
+    <h2>Galería de Imágenes</h2>
+
+    <div class="galeria">
+
+        <img src="img/portada.jpg" alt="">
+        <img src="img/economia.jpg" alt="">
+        <img src="img/inflacion.jpg" alt="">
+        <img src="img/compras.jpg" alt="">
+        <img src="img/transporte.jpg" alt="">
+
+    </div>
+
+</section>
+
+    <!-- CONCLUSIONES -->
+
+    <section id="conclusiones">
+
+        <h2>Conclusiones</h2>
+
+        <div class="card">
+
+            <p>
+                Los simuladores permiten visualizar cómo
+                pequeños cambios en precios y gastos generan
+                efectos importantes sobre la economía familiar.
+            </p>
+
+            <p>
+                La tecnología puede ayudar a comprender mejor
+                situaciones económicas cotidianas.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>Programación Web I</h3>
+
+        <p>
+            Proyecto Final - Observatorio de Economía Familiar
+        </p>
+
+        <p>
+            Nombre: JOSIAS HUGO AGUILAR NINA
+        </p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
