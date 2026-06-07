@@ -133,11 +133,9 @@ Nombre: JOSIAS HUGO AGUILAR NINA
 
 Materia: Programación Web I
 
-Universidad: MAYOR DE SAN ANDRES
+Universidad: U.M.S.A
 
 Gestión: 2026
 
 
 
-Repositorio GitHub:
-(Aquí colocarás el enlace de tu repositorio)
